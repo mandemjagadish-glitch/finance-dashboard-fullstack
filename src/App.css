@@ -1,0 +1,271 @@
+.dashboard {
+  padding: 40px;
+  background-color: #f4f6f9;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+}
+
+.dashboard > h1 {
+  color: #1e293b;
+  margin-bottom: 10px;
+}
+
+.dashboard > p {
+  color: #64748b;
+  margin-bottom: 30px;
+}
+
+.cards {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  flex: 1;
+  min-width: 200px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.card h2 {
+  font-size: 18px;
+  color: #64748b;
+}
+
+.card h1 {
+  color: #2563eb;
+  margin-top: 15px;
+}
+/* Transaction Form */
+
+.transaction-form {
+  background: white;
+  padding: 30px;
+  margin-top: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.transaction-form h2 {
+  margin-bottom: 20px;
+  color: #1e293b;
+}
+
+.transaction-form form {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.transaction-form input,
+.transaction-form select {
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  flex: 1;
+  min-width: 150px;
+}
+
+.transaction-form button {
+  background: #2563eb;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.transaction-form button:hover {
+  background: #1d4ed8;
+}
+/* Recent Transactions */
+
+.transactions,
+.chart-section {
+  background: white;
+  padding: 30px;
+  margin-top: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.transactions h2,
+.chart-section h2 {
+  margin-bottom: 20px;
+  color: #1e293b;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 15px;
+  text-align: left;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+th {
+  background: #f1f5f9;
+}
+
+.delete-btn {
+  background: #ef4444;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.delete-btn:hover {
+  background: #dc2626;
+}
+
+/* Income and Expenses Chart */
+
+.chart-item {
+  margin-bottom: 25px;
+}
+
+.chart-item p {
+  margin-bottom: 10px;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 25px;
+  background: #e2e8f0;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.income-progress {
+  height: 100%;
+  background: #22c55e;
+  border-radius: 20px;
+  transition: width 0.3s ease;
+}
+
+.expense-progress {
+  height: 100%;
+  background: #ef4444;
+  border-radius: 20px;
+  transition: width 0.3s ease;
+}
+.search-filter {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.search-filter input,
+.search-filter select {
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 15px;
+}
+
+.search-filter input {
+  flex: 1;
+  min-width: 200px;
+}
+
+.search-filter select {
+  min-width: 150px;
+}
+.edit-btn {
+  background: #f59e0b;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-right: 10px;
+}
+
+.edit-btn:hover {
+  background: #d97706;
+}
+/* FinanceHub Sidebar */
+
+.app-layout {
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+  min-height: 100vh;
+}
+
+.app-layout > .sidebar {
+  width: 250px;
+  min-width: 250px;
+  background: #0f172a;
+  color: white;
+  padding: 30px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.app-layout > .sidebar h2 {
+  color: white;
+  font-size: 24px;
+}
+
+.app-layout > .sidebar nav {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.app-layout > .sidebar nav a {
+  display: block;
+  color: #cbd5e1;
+  text-decoration: none;
+  padding: 14px;
+  border-radius: 10px;
+}
+
+.app-layout > .sidebar nav a:hover {
+  background: #2563eb;
+  color: white;
+}
+
+.app-layout > .dashboard {
+  flex: 1;
+  min-width: 0;
+  padding: 35px;
+}
+
+/* Mobile Layout */
+
+@media (max-width: 768px) {
+  .app-layout {
+    flex-direction: column;
+  }
+
+  .app-layout > .sidebar {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .app-layout > .sidebar nav {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .app-layout > .dashboard {
+    padding: 20px;
+  }
+}
