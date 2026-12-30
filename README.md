@@ -1,16 +1,54 @@
-# React + Vite
+# Finance Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A full-stack Finance Dashboard built using React.js, Python, FastAPI, and MySQL.
 
-Currently, two official plugins are available:
+I developed this project to practice full-stack development and understand how a frontend, backend, and database work together.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+The application helps users track their income, expenses, and total balance in one place.
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Add, view, edit, and delete transactions
+- Track total income, expenses, and balance
+- Search and filter transactions
+- View income and expense analytics
+- Responsive dashboard design
+- Store transaction details in MySQL
 
-## Expanding the ESLint configuration
+## Technologies Used
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **Frontend:** React.js, HTML, CSS, JavaScript
+- **Backend:** Python, FastAPI
+- **Database:** MySQL
+- **Tools:** VS Code, Git, GitHub, Postman
+
+## How It Works
+
+The React frontend allows users to manage their transactions.
+
+FastAPI handles the requests and communicates with MySQL to store and retrieve transaction details.
+
+The dashboard automatically updates the financial summary whenever a transaction is added, edited, or deleted.
+
+## Running the Project
+
+1. Clone the repository.
+2. Install frontend dependencies using `npm install`.
+3. Install the required Python packages.
+4. Create the `finance_dashboard` database in MySQL and configure the backend `.env` file.
+5. Start the FastAPI backend.
+6. Run the React frontend using `npm run dev`.
+
+## API Testing
+
+I tested the REST APIs using Postman and verified the database operations in MySQL Workbench.
+
+## What I Learned
+
+Through this project, I gained practical experience in React components, state management, REST API development, CRUD operations, MySQL integration, and debugging full-stack applications.
+
+## Developed By
+
+**Mandem Jagadish Kumar**
+
+GitHub: https://github.com/mandemjagadish-glitch
