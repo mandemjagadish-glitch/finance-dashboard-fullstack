@@ -47,6 +47,17 @@ I tested the REST APIs using Postman and verified the database operations in MyS
 
 Through this project, I gained practical experience in React components, state management, REST API development, CRUD operations, MySQL integration, and debugging full-stack applications.
 
+## Project Screenshots
+
+### Dashboard Overview
+![Dashboard](screenshots/dashboard.png)
+
+### Transaction Management
+![Transactions](screenshots/transactions.png)
+
+### Financial Analytics
+![Analytics](screenshots/analytics.png)
+
 ## Developed By
 
 **Mandem Jagadish Kumar**
